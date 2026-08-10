@@ -39,7 +39,7 @@ export default async function HomePage() {
                         {giveaway.title}
                       </h2>
                       {giveaway.description ? (
-                        <p className="mt-3 text-base leading-relaxed text-muted">
+                        <p className="mt-3 whitespace-pre-line text-base leading-relaxed text-muted">
                           {giveaway.description}
                         </p>
                       ) : null}

@@ -56,7 +56,7 @@ export default async function GiveawayPage({ params }: PageProps) {
               {giveaway.title}
             </h1>
             {giveaway.description ? (
-              <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
+              <p className="mt-5 whitespace-pre-line text-lg leading-relaxed text-muted sm:text-xl">
                 {giveaway.description}
               </p>
             ) : null}
