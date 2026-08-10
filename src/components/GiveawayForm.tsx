@@ -39,7 +39,7 @@ export function GiveawayForm({ giveaway }: GiveawayFormProps) {
         <p className="mt-3 text-base leading-relaxed text-muted">
           {state.status === "already_registered"
             ? "Mit dieser E-Mail bist du für dieses Gewinnspiel bereits registriert. Schau gerne bei unseren Kanälen vorbei."
-            : "Vielen Dank für deine Teilnahme. Wir melden uns bei den Gewinnerinnen und Gewinnern per E-Mail."}
+            : "Vielen Dank für deine Teilnahme. Wir melden uns bei dem Gewinner oder der Gewinnerin per E-Mail."}
         </p>
         <FollowLinks giveaway={giveaway} />
       </div>
