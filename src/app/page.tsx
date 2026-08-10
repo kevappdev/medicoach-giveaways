@@ -44,7 +44,7 @@ export default async function HomePage() {
                         </p>
                       ) : null}
                       {giveaway.prize_description ? (
-                        <p className="mt-3 inline-flex rounded-full bg-surface px-3 py-1 text-sm font-semibold text-foreground">
+                        <p className="mt-3 inline-flex whitespace-pre-line rounded-full bg-surface px-3 py-1 text-sm font-semibold text-foreground">
                           Gewinn: {giveaway.prize_description}
                         </p>
                       ) : null}

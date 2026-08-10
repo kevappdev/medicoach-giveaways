@@ -61,7 +61,7 @@ export default async function GiveawayPage({ params }: PageProps) {
               </p>
             ) : null}
             {giveaway.prize_description ? (
-              <p className="mt-6 inline-flex rounded-full bg-surface px-4 py-2 text-sm font-semibold text-foreground">
+              <p className="mt-6 inline-flex whitespace-pre-line rounded-full bg-surface px-4 py-2 text-sm font-semibold text-foreground">
                 Zu gewinnen: {giveaway.prize_description}
               </p>
             ) : null}
